@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LinkedListsBackend/LinkedListsBackend.csproj" />
+  <Project Path="LinkedListsFrontend/LinkedListsFrontend.csproj" />
+</Solution>
